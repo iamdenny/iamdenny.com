@@ -12,6 +12,9 @@
     <meta property="og:url" content="https://iamdenny.com/" />
     <title>DENNY/AI — 직접 만들고 운영하는 웹 서비스</title>
     <link rel="canonical" href="https://iamdenny.com/" />
+    <link rel="alternate" hreflang="ko" href="https://iamdenny.com/" />
+    <link rel="alternate" hreflang="en" href="https://iamdenny.com/en/" />
+    <link rel="alternate" hreflang="x-default" href="https://iamdenny.com/" />
     <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml" />
     <link rel="icon" href="./assets/favicon-32.png" sizes="32x32" type="image/png" />
     <link rel="apple-touch-icon" href="./assets/apple-touch-icon.png" />
@@ -37,7 +40,7 @@
       </a>
       <div class="signal"><span aria-hidden="true"></span>INDEPENDENT MAKER · SEOUL</div>
       <nav aria-label="주요 메뉴">
-        <a href="#projects">서비스</a><a href="#guides">사용 가이드</a><a href="#about">만든 사람</a>
+        <a href="#projects">서비스</a><a href="#guides">사용 가이드</a><a href="./about.html">만든 사람</a><a href="./en/" hreflang="en" lang="en">English</a>
       </nav>
     </header>
 
@@ -60,7 +63,7 @@
         <div class="hero-whispers" aria-hidden="true"><span>WORK · PLAY · LEARN</span><span>SMALL PROBLEMS, USEFUL TOOLS</span><span>BUILT AND MAINTAINED</span></div>
         <div class="hero-copy">
           <p class="overline"><span>DENNY LIM</span> 직접 만들고 운영하는 웹 서비스</p>
-          <h1 class="kinetic-text" id="hero-title"><span class="line line-1">작은 문제를</span><span class="line line-2">직접 <em>풀어요.</em></span></h1>
+          <h1 class="kinetic-text" id="hero-title"><span class="line line-1">작은 문제를</span><span class="line line-2">직접 <em>풀어요.</em></span><span class="line line-keyword">무료 웹 도구 · 게임 · 학습 서비스</span></h1>
           <p class="hero-intro">계산과 변환부터 대진표, 학습과 만들기까지. 필요한 순간에 바로 쓸 수 있는 서비스를 설계하고 운영합니다.</p>
           <div class="hero-actions">
             <a class="projects-cta" href="#projects">서비스 둘러보기 <span aria-hidden="true">↘</span></a>
@@ -253,9 +256,16 @@
         <header class="updates-heading">
           <p class="eyebrow">WHAT'S NEW</p>
           <h2 id="updates-title">최근 업데이트</h2>
-          <p>서비스마다 조금씩 다듬고 있어요. 최근에 바뀐 것들을 모아 보여드립니다.</p>
+          <p>서비스마다 조금씩 다듬고 있어요. 최근에 바뀐 것들을 모아 보여드립니다. 마지막 업데이트: <time datetime="2026-12-16">2026.12.16</time></p>
         </header>
         <ol class="updates-list">
+          <li>
+            <time datetime="2026-12-16">2026.12.16</time>
+            <div>
+              <strong>DENNY/AI 포털</strong>
+              <p>영문 소개 페이지와 만든 사람·문의 페이지를 추가했어요. 국기 퀴즈 안내도 한국 시간 자정 교체 기준으로 고쳤습니다.</p>
+            </div>
+          </li>
           <li>
             <time datetime="2026-12-15">2026.12.15</time>
             <div>
@@ -331,7 +341,7 @@
           <article class="guide-card">
             <span class="guide-index">03 / DAILY PRACTICE</span>
             <h3>오늘의 국기 퀴즈와<br />지역별 연습</h3>
-            <p>일일 기록 기준이 UTC인 이유, 연습 라운드와 기록을 구분하는 방법을 안내합니다.</p>
+            <p>일일 기록이 한국 시간 자정에 바뀌는 이유, 연습 라운드와 기록을 구분하는 방법을 안내합니다.</p>
             <a href="./guides/daily-flags.html" data-guide-link data-guide-id="daily-flags">퀴즈와 기록 알아보기 <span aria-hidden="true">↗</span></a>
           </article>
           <article class="guide-card">
@@ -460,8 +470,8 @@
           </header>
           <div class="faq-list">
             <details>
-              <summary>국기 퀴즈는 현지 자정에 새로 바뀌나요?</summary>
-              <p>아니요. 일일 도전은 UTC 0시에 바뀝니다. 한국 시간으로는 오전 9시에 새 문제가 시작되며, 지역별 연습은 오늘의 기록에 영향을 주지 않습니다.</p>
+              <summary>국기 퀴즈는 언제 새로 바뀌나요?</summary>
+              <p>일일 도전은 한국 시간 자정에 바뀝니다. 전 세계 이용자가 같은 날짜의 문제를 풀며, 지역별 연습은 오늘의 기록에 영향을 주지 않습니다.</p>
             </details>
             <details>
               <summary>Denny Print에서 정답지를 따로 만들 수 있나요?</summary>
@@ -499,6 +509,6 @@
       </section>
     </main>
 
-    <footer><span>© 2026 DENNY LIM</span><span>직접 만들고, 직접 다듬습니다.</span><nav class="footer-services" aria-label="다른 Denny 서비스"><a href="https://squishy.iamdenny.com/ko/" target="_blank" rel="noopener noreferrer" data-service-id="squishy" data-service-position="footer">말랑모아</a><a href="https://games.iamdenny.com/ko/" target="_blank" rel="noopener noreferrer" data-service-id="games" data-service-position="footer">Denny Games</a><a href="https://print.iamdenny.com/ko/" target="_blank" rel="noopener noreferrer" data-service-id="print" data-service-position="footer">Denny Print</a><a href="https://daily.iamdenny.com/ko/" target="_blank" rel="noopener noreferrer" data-service-id="daily" data-service-position="footer">Denny Daily</a><a href="https://compare.iamdenny.com/ko/" target="_blank" rel="noopener noreferrer" data-service-id="compare" data-service-position="footer">Denny Compare</a><a href="https://bracket.iamdenny.com/ko/" target="_blank" rel="noopener noreferrer" data-service-id="bracket" data-service-position="footer">Denny Bracket</a><a href="https://spin.iamdenny.com/ko/" target="_blank" rel="noopener noreferrer" data-service-id="spin" data-service-position="footer">Denny Spin</a><a href="https://type.iamdenny.com/ko/" target="_blank" rel="noopener noreferrer" data-service-id="type" data-service-position="footer">Denny Type</a><a href="https://tools.iamdenny.com/ko/" target="_blank" rel="noopener noreferrer" data-service-id="tools" data-service-position="footer">Everyday Tools</a></nav><a href="./privacy.html">개인정보 처리 안내</a><button class="analytics-settings-button" type="button" data-analytics-settings>분석 설정</button><a href="#top">처음으로 ↑</a></footer>
+    <footer><span>© 2026 DENNY LIM</span><span>직접 만들고, 직접 다듬습니다.</span><nav class="footer-services" aria-label="다른 Denny 서비스"><a href="https://squishy.iamdenny.com/ko/" target="_blank" rel="noopener noreferrer" data-service-id="squishy" data-service-position="footer">말랑모아</a><a href="https://games.iamdenny.com/ko/" target="_blank" rel="noopener noreferrer" data-service-id="games" data-service-position="footer">Denny Games</a><a href="https://print.iamdenny.com/ko/" target="_blank" rel="noopener noreferrer" data-service-id="print" data-service-position="footer">Denny Print</a><a href="https://daily.iamdenny.com/ko/" target="_blank" rel="noopener noreferrer" data-service-id="daily" data-service-position="footer">Denny Daily</a><a href="https://compare.iamdenny.com/ko/" target="_blank" rel="noopener noreferrer" data-service-id="compare" data-service-position="footer">Denny Compare</a><a href="https://bracket.iamdenny.com/ko/" target="_blank" rel="noopener noreferrer" data-service-id="bracket" data-service-position="footer">Denny Bracket</a><a href="https://spin.iamdenny.com/ko/" target="_blank" rel="noopener noreferrer" data-service-id="spin" data-service-position="footer">Denny Spin</a><a href="https://type.iamdenny.com/ko/" target="_blank" rel="noopener noreferrer" data-service-id="type" data-service-position="footer">Denny Type</a><a href="https://tools.iamdenny.com/ko/" target="_blank" rel="noopener noreferrer" data-service-id="tools" data-service-position="footer">Everyday Tools</a></nav><a href="./about.html">만든 사람</a><a href="./contact.html">문의</a><a href="./en/" hreflang="en" lang="en">English</a><a href="./privacy.html">개인정보 처리 안내</a><button class="analytics-settings-button" type="button" data-analytics-settings>분석 설정</button><a href="#top">처음으로 ↑</a></footer>
   </body>
 </html>

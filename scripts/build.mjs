@@ -11,6 +11,9 @@ const requiredFiles = [
   'analytics-consent.js',
   'space.js',
   'privacy.html',
+  'en/index.html',
+  'about.html',
+  'contact.html',
   'guides/tournament-format.html',
   'guides/print-answer-key.html',
   'guides/daily-flags.html',
@@ -43,7 +46,7 @@ const guidePaths = [...html.matchAll(/href="\.\/(guides\/[^\"]+\.html)"/g)].map(
 for (const path of guidePaths) {
   if (!sitemap.includes(`https://iamdenny.com/${path}`)) throw new Error(`sitemap.xml must include ${path}`);
 }
-for (const path of ['index.html', ...requiredFiles.filter((file) => file.startsWith('guides/') && file.endsWith('.html')), 'privacy.html']) {
+for (const path of ['index.html', ...requiredFiles.filter((file) => file.startsWith('guides/') && file.endsWith('.html')), 'privacy.html', 'en/index.html', 'about.html', 'contact.html']) {
   const page = await readFile(path, 'utf8');
   for (const [, source] of page.matchAll(/<img\b[^>]*\ssrc="([^"]+)"/g)) {
     if (/^(?:https?:|data:)/i.test(source)) continue;
