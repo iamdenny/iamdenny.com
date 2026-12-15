@@ -190,7 +190,8 @@ main .eyebrow::after { content: ""; position: absolute; left: 0; bottom: -9px; w
 .contact-bottom { position: relative; z-index: 2; display: flex; align-items: end; justify-content: space-between; }
 .contact-link { display: flex; width: min(100%, 620px); align-items: center; justify-content: space-between; padding: 20px 0; border-bottom: 1px solid var(--white); font-size: clamp(17px, 2vw, 25px); font-weight: 650; letter-spacing: -.02em; text-decoration: none; }
 .contact-link span { color: var(--cyan); font-size: 38px; }.contact-bottom > div { display: flex; gap: 22px; }.contact-bottom > div a { font: 600 9px ui-monospace, monospace; letter-spacing: .14em; }
-footer { display: flex; justify-content: space-between; gap: 24px; padding: 25px 4vw; border-top: 1px solid rgb(255 255 255 / 12%); color: var(--muted); font: 500 8px ui-monospace, monospace; letter-spacing: .12em; }
+footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px 24px; padding: 25px 4vw; border-top: 1px solid rgb(255 255 255 / 12%); color: var(--muted); font: 500 8px ui-monospace, monospace; letter-spacing: .12em; }
+.footer-services { display: flex; flex-wrap: wrap; gap: 8px 16px; }
 
 @supports ((animation-timeline: view()) and (animation-range: entry)) {
   .hero-sculpture { animation: hero-parallax linear both; animation-timeline: scroll(); animation-range: 0 100vh; }
