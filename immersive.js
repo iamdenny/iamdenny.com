@@ -130,6 +130,7 @@ function activateConcept(button) {
   conceptFocus.textContent = button.textContent;
   conceptDefinition.textContent = button.dataset.definition;
   conceptAction.href = button.dataset.serviceUrl;
+  conceptAction.dataset.serviceId = button.dataset.serviceId;
   conceptAction.textContent = `${button.dataset.serviceLabel} ↗`;
   if (!reduceMotion) {
     [conceptKicker, conceptFocus, conceptDefinition].forEach((item, index) => {
@@ -148,6 +149,7 @@ function resetConcepts() {
   conceptFocus.textContent = '어떤 일을 할까요?';
   conceptDefinition.textContent = '주제를 고르면 필요한 기능과 시작 방법을 보여드립니다.';
   conceptAction.href = 'https://tools.iamdenny.com/ko/';
+  conceptAction.dataset.serviceId = 'tools';
   conceptAction.textContent = 'Everyday Tools 둘러보기 ↗';
 }
 
