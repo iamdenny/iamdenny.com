@@ -165,6 +165,7 @@ test('service navigation and guide actions map to bounded product events', () =>
   click(target({ text: '대진표', dataset: { serviceId: 'bracket' }, selectors: ['.concept-cloud button[data-service-id]'] }));
   click(target({ dataset: { serviceFilter: 'work' }, selectors: ['[data-service-filter]'] }));
   click(target({ dataset: { guideId: 'tournament-format' }, selectors: ['a[data-guide-link]'] }));
+  click(target({ href: 'https://bracket.iamdenny.com/ko/', dataset: { serviceId: 'bracket', servicePosition: 'service_card' }, selectors: ['a[data-service-id]', 'a[href^="http"]'] }));
 
   assert.deepEqual(calls, [
     ['navigation_click', { page_type: 'home', item_id: 'mind', position: 'header' }],
@@ -172,7 +173,8 @@ test('service navigation and guide actions map to bounded product events', () =>
     ['external_link_click', { page_type: 'home', item_type: 'github', destination: 'https://github.com/iamdenny?tab=repositories', position: 'contact' }],
     ['content_open', { page_type: 'home', item_type: 'service_task', item_id: 'bracket' }],
     ['setting_change', { page_type: 'home', item_type: 'service_category', item_id: 'work' }],
-    ['content_open', { page_type: 'home', item_type: 'guide', item_id: 'tournament-format' }]
+    ['content_open', { page_type: 'home', item_type: 'guide', item_id: 'tournament-format' }],
+    ['service_click', { page_type: 'home', service_id: 'bracket', destination: 'https://bracket.iamdenny.com/ko/', position: 'service_card' }]
   ]);
 });
 

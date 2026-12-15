@@ -7,6 +7,7 @@ const ALLOWED_PROPERTIES = new Set([
   'page_type',
   'item_type',
   'item_id',
+  'service_id',
   'destination',
   'position',
   'result_count',
@@ -134,7 +135,14 @@ export function setupAnalyticsEvents(documentObject = document, analytics = crea
     const target = event.target?.closest?.('a, button');
     if (!target) return;
 
-    if (target.matches('.concept-cloud button[data-service-id]')) {
+    if (target.matches('a[data-service-id]')) {
+      analytics.track('service_click', {
+        page_type: 'home',
+        service_id: target.dataset.serviceId,
+        destination: target.href,
+        position: target.dataset.servicePosition || 'service_link'
+      });
+    } else if (target.matches('.concept-cloud button[data-service-id]')) {
       analytics.track('content_open', {
         page_type: 'home', item_type: 'service_task', item_id: target.dataset.serviceId
       });
