@@ -90,6 +90,7 @@ main .eyebrow::after { content: ""; position: absolute; left: 0; bottom: -9px; w
 .hero h1 { margin: 0; font-size: clamp(80px, 12vw, 185px); font-weight: 850; line-height: .73; letter-spacing: -.085em; text-transform: uppercase; }
 .hero h1 .line { display: block; }
 .hero h1 .line-2 { margin-left: 10vw; }
+.hero h1 .line-keyword { margin: 3.2vh 0 0 10.5vw; font-size: clamp(15px, 1.6vw, 24px); font-weight: 650; line-height: 1.4; letter-spacing: -.02em; color: var(--muted); }
 .hero h1 em { color: transparent; font-style: normal; -webkit-text-stroke: 1.5px var(--white); text-shadow: 0 0 45px rgb(124 60 255 / 44%); }
 .kinetic-text .glyph { --gx: 0; display: inline-block; white-space: pre; transform-origin: 50% 72%; rotate: calc(var(--scroll-v) * var(--gx) * .7deg); animation: glyph-alive 4.6s cubic-bezier(.4,0,.2,1) calc(var(--gi) * -90ms) infinite alternate; will-change: transform, rotate; }
 .kinetic-text .glyph-space { width: .26em; }
@@ -226,7 +227,7 @@ footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16
   .site-header { grid-template-columns: 1fr auto; height: 68px; }.signal { display: none; }.site-header nav { gap: 18px; }
   .hero::after { background: linear-gradient(0deg, var(--black) 4%, rgb(5 5 7 / 28%) 55%, rgb(5 5 7 / 58%)); }
   .hero-sculpture { right: -30vw; top: 53%; width: 112vw; opacity: .76; }
-  .hero-copy { top: 42%; }.hero h1 { font-size: clamp(67px, 19vw, 120px); line-height: .8; }.hero h1 .line-2 { margin-left: 0; }.hero-intro { margin-left: 0; max-width: 390px; }
+  .hero-copy { top: 42%; }.hero h1 { font-size: clamp(67px, 19vw, 120px); line-height: .8; }.hero h1 .line-2 { margin-left: 0; }.hero h1 .line-keyword { margin-left: 0; }.hero-intro { margin-left: 0; max-width: 390px; }
   .hero-meta { gap: 22px; }.hero-meta div:first-child { display: none; }
   .manifesto { grid-template-columns: 1fr; padding-bottom: 180px; }.mind-object { min-height: 520px; }.glass-core { width: min(70vw, 380px); }.thought-stream { grid-template-columns: 1fr; }.thought-stream > i { display: none; }.thought-stream article:not(:last-child) { padding-bottom: 12px; border-bottom: 1px solid rgb(255 255 255 / 10%); }
   .epoch { min-height: auto; padding: 110px 0 30px; }.epoch > .scene-index { top: 38px; }.epoch-stage { position: relative; min-height: auto; grid-template-columns: 1fr; gap: 45px; padding: 40px 4vw 0; }.epoch-head { max-width: 680px; }.epoch-head h2 { font-size: clamp(68px, 14vw, 105px); }.concept-universe { width: min(100%, 780px); height: 720px; min-height: 0; justify-self: center; }
