@@ -6,3 +6,6 @@ subdomain=daily.iamdenny.com
 subdomain=compare.iamdenny.com
 subdomain=games.iamdenny.com
 subdomain=squishy.iamdenny.com
+subdomain=spin.iamdenny.com
+subdomain=bracket.iamdenny.com
+subdomain=type.iamdenny.com
