@@ -827,3 +827,128 @@ footer a:hover { color: var(--cyan); }
 @media (forced-colors: active) {
   .updates-list li { border-color: CanvasText; }
 }
+
+/* ============================================================
+   Apple design layer (2027-01-01 대표 지시 "애플 디자인 참고해서 전체 개선해")
+   다크 토큰: 검정 배경, 카드 #1c1c1e / 그룹 #2c2c2e, 라벨 #f5f5f7,
+   보조 #a1a1a6, 구분선 rgba(84,84,88,.45). 유리는 헤더에만,
+   네온 글로우·하드 그림자 절제, 카드 반경 18, 버튼 캡슐·44px 이상.
+   몰입형 장면 구조와 액센트 색은 유지. 기능·마크업 무변경.
+   ============================================================ */
+:root {
+  --black: #000;
+  --white: #f5f5f7;
+  --muted: #a1a1a6;
+  --separator: rgba(84, 84, 88, .45);
+  --card: #1c1c1e;
+  --group: #2c2c2e;
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Apple SD Gothic Neo", "Noto Sans KR", Inter, Pretendard, "Helvetica Neue", sans-serif;
+}
+html, body { background: #000; }
+body { font-size: 17px; line-height: 1.6; letter-spacing: -.01em; }
+:focus-visible { outline: 3px solid var(--cyan); outline-offset: 2px; }
+
+/* 배경 장식·네온 절제 */
+body::before { background: radial-gradient(ellipse 34% 28% at 23% 31%, rgb(62 78 255 / 6%), transparent 72%), radial-gradient(ellipse 28% 37% at 78% 66%, rgb(190 47 255 / 5%), transparent 74%), radial-gradient(ellipse 22% 28% at 57% 18%, rgb(50 219 255 / 4%), transparent 70%); }
+.depth-field { opacity: .26; }
+.depth-field::after { box-shadow: none; }
+.noise { opacity: .03; }
+.sculpture-glow { opacity: .3; }
+.hero h1 em, .hero h1 .line-1 .glyph { text-shadow: none; }
+main .eyebrow::after { box-shadow: none; }
+.brand-mark { filter: none; }
+.signal span { box-shadow: none; }
+.glass-core { box-shadow: inset 30px 20px 80px rgb(255 255 255 / 8%), 0 24px 64px rgb(0 0 0 / 45%); }
+.contact-globe, .contact-globe.is-webgl { box-shadow: 0 0 80px rgb(97 46 227 / 16%); }
+.universe-core { box-shadow: inset 18px 15px 55px rgb(255 255 255 / 6%), 0 24px 64px rgb(0 0 0 / 45%); }
+.concept-cloud button, .concept-cloud button.is-active, .concept-cloud button::before { box-shadow: none; }
+
+/* 유리 머티리얼 헤더 (유리는 헤더에만) */
+.site-header { height: 64px; background: rgba(22, 22, 23, .8); border-bottom: 1px solid var(--separator); -webkit-backdrop-filter: saturate(180%) blur(20px); backdrop-filter: saturate(180%) blur(20px); }
+.brand { font-size: 15px; font-weight: 700; letter-spacing: -.01em; }
+.site-header nav { gap: 28px; font-family: inherit; font-size: 12px; font-weight: 500; letter-spacing: .01em; }
+.site-header nav a { display: inline-flex; align-items: center; min-height: 44px; }
+
+/* 타이포 위계 */
+.hero h1 { font-size: clamp(48px, 5.6vw, 88px); font-weight: 700; line-height: 1.05; letter-spacing: -.03em; }
+.manifesto h2, .epoch-head h2, .guides-heading h2, .faq-layout h2, .contact h2, .updates-heading h2, .projects-heading h2 { font-weight: 700; line-height: 1.08; letter-spacing: -.03em; }
+.hero-intro { font-size: 17px; line-height: 1.6; }
+.projects-heading p, .guides-heading > p:last-child, .updates-heading > p:last-child, .faq-layout header > p:last-child { font-size: 16px; line-height: 1.65; }
+.manifesto-copy > p:last-child, .epoch-head > p:last-child, .about-copy { line-height: 1.65; }
+.eyebrow, .overline { letter-spacing: .12em; }
+.scene { border-top-color: var(--separator); }
+footer { border-top-color: var(--separator); font-family: inherit; font-size: 12px; font-weight: 400; letter-spacing: .01em; }
+footer a { display: inline-flex; align-items: center; min-height: 44px; color: var(--muted); }
+footer a:hover { color: var(--white); }
+
+/* 버튼: 캡슐, 44px 이상, 눌림 피드백 */
+.projects-cta { min-height: 52px; padding: 14px 28px; border-radius: 999px; border-color: transparent; background: #f5f5f7; color: #000; box-shadow: none; font-size: 15px; transition: background .2s ease, transform .2s ease; }
+.projects-cta:hover { background: #fff; }
+.projects-cta:active, .guide-cta a:active, .study-calculator button:active { transform: scale(.98); }
+.hero-secondary { font-size: 15px; }
+.service-filters button { min-height: 44px; padding: 10px 20px; border-color: transparent; background: var(--card); color: var(--muted); font-size: 13px; }
+.service-filters button:hover { transform: none; border-color: transparent; background: var(--group); color: var(--white); }
+.service-filters button[aria-pressed="true"] { background: #f5f5f7; color: #000; border-color: transparent; box-shadow: none; }
+.prompt-bar button { border-radius: 999px; font-family: inherit; font-size: 12px; letter-spacing: .02em; }
+.prompt-bar .generate { background: #f5f5f7; color: #000; }
+.universe-core a { min-height: 44px; padding: 10px 20px; border-color: transparent; background: var(--group); font-size: 13px; }
+.guide-cta a { min-height: 48px; padding: 12px 24px; border-color: transparent; background: #f5f5f7; color: #000; font-size: 14px; }
+.study-calculator button { min-height: 48px; padding: 12px 24px; border-color: transparent; background: var(--group); color: var(--white); }
+.study-calculator button:hover { background: #3a3a3c; }
+.analytics-consent-choice { min-height: 48px; border-radius: 999px; border-color: transparent; background: var(--group); font-family: inherit; font-size: 14px; }
+.analytics-consent-choice:hover { background: #3a3a3c; }
+.analytics-settings-button { min-height: 44px; padding: 10px 18px; border-radius: 999px; border-color: transparent; background: var(--card); font-family: inherit; font-size: 13px; }
+.contact-bottom > div a { min-height: 44px; }
+
+/* 카드·표면: 불투명 #1c1c1e, 반경 18, 그림자 절제 */
+.project-card, .guide-card { background: var(--card); border: 1px solid var(--separator); border-radius: 18px; box-shadow: none; }
+.project-card:hover { transform: translateY(-4px); box-shadow: none; }
+.guide-card:hover { transform: translateY(-4px); border-color: rgba(255, 255, 255, .35); box-shadow: none; }
+.project-card p { font-size: 14px; line-height: 1.7; color: var(--muted); }
+.guide-card p { font-size: 15px; line-height: 1.7; color: var(--muted); }
+.guide-card a { font-size: 14px; }
+.project-preview { border-radius: 12px; border-color: var(--separator); background: #000; }
+.project-preview figcaption { background: var(--group); border-top-color: var(--separator); }
+.project-actions { border-top-color: var(--separator); }
+.project-actions .project-address { min-height: 48px; padding: 12px 18px; border-radius: 999px; background: var(--group); color: var(--white); }
+.project-guide { padding-inline: 18px; }
+.quick-directory { background: var(--card); border-color: var(--separator); border-radius: 18px; }
+.quick-directory a { min-height: 48px; border-radius: 12px; border-color: transparent; background: var(--group); color: var(--white); }
+.quick-directory a:hover { background: #3a3a3c; border-color: transparent; }
+.projects-count { border-radius: 12px; border-color: var(--separator); background: var(--card); }
+.thought-stream { background: var(--card); border-color: var(--separator); border-radius: 18px; -webkit-backdrop-filter: none; backdrop-filter: none; animation: none; }
+.console-shell { background: var(--card); border-color: var(--separator); border-radius: 18px; box-shadow: 0 4px 24px rgb(0 0 0 / 40%); -webkit-backdrop-filter: none; backdrop-filter: none; animation: none; }
+.analytics-consent { background: var(--card); border-color: var(--separator); border-radius: 18px; box-shadow: 0 8px 40px rgb(0 0 0 / 55%); }
+
+/* 가이드 본문 위계 */
+.guide-article h1 { font-size: clamp(34px, 5vw, 56px); line-height: 1.12; letter-spacing: -.025em; }
+.guide-lead { font-size: 19px; line-height: 1.65; color: var(--muted); }
+.guide-body h2 { font-size: clamp(24px, 2.6vw, 32px); line-height: 1.25; letter-spacing: -.02em; }
+.guide-body p, .guide-body li { font-size: 17px; line-height: 1.75; color: #d1d1d6; }
+.guide-toc, .guide-related, .guide-cta, .match-calculator, .ratio-demo, .study-calculator { background: var(--card); border-color: var(--separator); border-radius: 18px; box-shadow: none; }
+.guide-note { background: var(--card); border-left-color: var(--separator); border-radius: 0 18px 18px 0; }
+.guide-capture img { border-radius: 18px; border-color: var(--separator); }
+.match-calculator input, .study-inputs input { min-height: 52px; border-radius: 12px; border-color: transparent; background: var(--group); color: var(--white); font-family: inherit; }
+.match-results div { background: var(--group); border-color: transparent; border-radius: 12px; }
+.study-calculator .study-result { background: var(--group); border-radius: 12px; }
+.guide-table th, .guide-table td { border-block-color: var(--separator); }
+.guide-table thead th { color: var(--muted); }
+.faq-list details { border-top-color: var(--separator); }
+.faq-list details:last-child { border-bottom-color: var(--separator); }
+.faq-list summary { font-size: 16px; font-weight: 600; }
+.faq-list summary::after { color: var(--muted); }
+.faq-list details p { font-size: 15px; line-height: 1.7; }
+.updates-list li { border-top-color: var(--separator); }
+.updates-list li:last-child { border-bottom-color: var(--separator); }
+.updates-list time { color: var(--muted); }
+.updates-list p { font-size: 15px; line-height: 1.7; color: var(--muted); }
+
+@media (max-width: 560px) {
+  body { font-size: 16px; }
+  .site-header { height: 56px; }
+  .hero h1 { font-size: clamp(40px, 11.5vw, 54px); }
+  .guide-body p, .guide-body li { font-size: 16px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .projects-cta:active, .guide-cta a:active, .study-calculator button:active, .project-card:hover, .guide-card:hover { transform: none; }
+}
